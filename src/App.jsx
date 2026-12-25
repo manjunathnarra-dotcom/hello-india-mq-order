@@ -29,6 +29,8 @@ import {
   Database,
   Wifi,
   WifiOff,
+  ChevronLeft,
+  ChevronRight,
 } from 'lucide-react';
 import { supabase, isSupabaseConfigured } from './supabaseClient';
 import { playOrderChime } from './sound';
@@ -3664,9 +3666,6 @@ export default function App() {
 
                 <div className="border-t border-stone-200 bg-stone-50 p-5">
                   <div className="space-y-1.5 text-sm">
-</span>
-                      </div>
-                    )}
                     <div className="flex justify-between pt-1 text-base font-extrabold text-slate-900">
                       <span>Total (Pay at Counter)</span>
                       <span>{formatAUD(total)}</span>
