@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+  .docket-print-area {
+    width: 80mm;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+}
